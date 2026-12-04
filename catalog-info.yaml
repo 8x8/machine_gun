@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: machine_gun
+  description: "HTTP/1 and HTTP/2 client for Elixir. Based on Gun and Poolboy."
+  labels:
+    8x8.com/customer-impact: "false"
+  annotations:
+    github.com/project-slug: 8x8/machine_gun
+spec:
+  type: service
+  lifecycle: non-production
+  # TODO: set your team (for example terra) or a person (user:default/firstname-lastname)
+  owner: todo-set-team-or-person
